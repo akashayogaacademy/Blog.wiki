@@ -1,0 +1,1 @@
+[Akasha Yoga Academy](http://akashayogaacademy.com/)
